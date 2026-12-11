@@ -1,27 +1,27 @@
 {
-  "run_at": "2026-12-10T00:54:31Z",
+  "run_at": "2026-12-11T03:25:03Z",
   "sources": {
     "fuel": {
-      "status": "failed",
-      "detail": "SourceError: checks failed:\n00:53:55  12 of 13 FAIL 1 unique_stg_fuel_date ........................................... [FAIL 1 in 0.03s]",
-      "latest": "2026-12-03",
-      "age_days": 7,
+      "status": "ok",
+      "detail": "",
+      "latest": "2026-12-10",
+      "age_days": 1,
       "limit_days": 10,
-      "rows": 490
+      "rows": 491
     },
     "fx": {
       "status": "ok",
       "detail": "",
-      "latest": "2026-12-09",
+      "latest": "2026-12-10",
       "age_days": 1,
       "limit_days": 7,
-      "rows": 38859
+      "rows": 38885
     },
     "cpi": {
       "status": "ok",
       "detail": "",
       "latest": "2026-10-01",
-      "age_days": 70,
+      "age_days": 71,
       "limit_days": 100,
       "rows": 48076
     }
