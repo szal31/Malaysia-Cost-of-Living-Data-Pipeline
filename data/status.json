@@ -1,27 +1,27 @@
 {
-  "run_at": "2026-12-14T01:54:55Z",
+  "run_at": "2026-12-15T07:39:36Z",
   "sources": {
     "fuel": {
       "status": "ok",
       "detail": "",
       "latest": "2026-12-10",
-      "age_days": 4,
+      "age_days": 5,
       "limit_days": 10,
       "rows": 491
     },
     "fx": {
       "status": "ok",
       "detail": "",
-      "latest": "2026-12-11",
-      "age_days": 3,
+      "latest": "2026-12-14",
+      "age_days": 1,
       "limit_days": 7,
-      "rows": 38911
+      "rows": 38937
     },
     "cpi": {
       "status": "ok",
       "detail": "",
       "latest": "2026-10-01",
-      "age_days": 74,
+      "age_days": 75,
       "limit_days": 100,
       "rows": 48076
     }
