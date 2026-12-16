@@ -1,11 +1,11 @@
 {
-  "run_at": "2026-12-16T04:45:40Z",
+  "run_at": "2026-12-16T19:56:02Z",
   "sources": {
     "fuel": {
       "status": "ok",
       "detail": "",
       "latest": "2026-12-10",
-      "age_days": 6,
+      "age_days": 7,
       "limit_days": 10,
       "rows": 491
     },
@@ -13,7 +13,7 @@
       "status": "ok",
       "detail": "",
       "latest": "2026-12-15",
-      "age_days": 1,
+      "age_days": 2,
       "limit_days": 7,
       "rows": 38963
     },
@@ -21,7 +21,7 @@
       "status": "ok",
       "detail": "",
       "latest": "2026-10-01",
-      "age_days": 76,
+      "age_days": 77,
       "limit_days": 100,
       "rows": 48076
     }
